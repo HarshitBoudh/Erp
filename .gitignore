@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# IDE
+.idea/
+.vscode/
+
+# Build
+out/
+
+# Videos
+*.mp4
+
